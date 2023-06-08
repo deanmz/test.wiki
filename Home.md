@@ -13,3 +13,6 @@ Welcome to the test wiki!
 ![new-icons 4](https://github.com/deanmz/test/assets/13230295/86998375-dbe7-4d05-8056-777b958dca21)
 
 ![new-icons 5](https://github.com/deanmz/test/assets/13230295/a68cce52-49af-4627-8aaa-3f02999527e5)
+
+![button_bg_silver 1](https://github.com/deanmz/test/assets/13230295/654efe12-96a9-4a88-a1bd-d3e76efb094c)
+
