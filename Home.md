@@ -5,3 +5,5 @@ Welcome to the test wiki!
 
 
 ![new-icons 2](https://github.com/deanmz/test/assets/13230295/1e02dc93-89cc-4ba6-9da5-15f1d66dc790)
+
+![new-icons 2](https://github.com/deanmz/test/assets/13230295/3352aa8b-715b-4759-b957-07d6d95c7246)
