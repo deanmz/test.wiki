@@ -19,3 +19,4 @@ Welcome to the test wiki!
 ![window-buttons](https://github.com/deanmz/test/assets/13230295/3ec70efb-fd9d-4bb4-8a58-4fd1aad184e4)
 
 
+![window-buttons](https://github.com/deanmz/test/assets/13230295/34ce114f-e393-43f2-8fde-0705cbe8dfa7)
