@@ -24,3 +24,5 @@ Welcome to the test wiki!
 ![new-icons 6](https://github.com/deanmz/test/assets/13230295/2ac03560-47d1-4e55-8033-0aad82340ce2)
 
 ![new-icons 7](https://github.com/deanmz/test/assets/13230295/96e8ba60-bcae-41b3-b05e-d0f3526ad976)
+
+![new-icons 7](https://github.com/deanmz/test/assets/13230295/34822371-1e94-4863-a730-7fd3a2c136b0)
