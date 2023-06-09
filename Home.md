@@ -16,3 +16,6 @@ Welcome to the test wiki!
 
 ![button_bg_silver 1](https://github.com/deanmz/test/assets/13230295/654efe12-96a9-4a88-a1bd-d3e76efb094c)
 
+![window-buttons](https://github.com/deanmz/test/assets/13230295/3ec70efb-fd9d-4bb4-8a58-4fd1aad184e4)
+
+
