@@ -33,3 +33,4 @@ Welcome to the test wiki!
 
 ![new-icons 11](https://github.com/deanmz/test/assets/13230295/23547fea-75bb-487f-8a13-4c83106e66d0)
 
+![new-icons 12](https://github.com/deanmz/test/assets/13230295/b25b6f8e-55bc-452a-8df6-0d6e9a9057fe)
